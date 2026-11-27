@@ -36,14 +36,30 @@ Me estoy formando en desarrollo web y construyo aplicaciones de principio a fin:
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white)
 
-## Proyectos
+## Proyectos destacados
 
 | Proyecto | Descripción |
 |---|---|
 | [ComisionaTe](https://github.com/Ivanjrg9/comisionate) | Plataforma web que conecta empresas de placas solares con comerciales a comisión. Next.js, TypeScript, Tailwind y Supabase, con pruebas (Vitest y Playwright). |
-| [EJERCICIOS-DAW-2026](https://github.com/Ivanjrg9/EJERCICIOS-DAW-2026) | Ejercicios y prácticas de programación en Java (1º DAW): bucles, vectores, matrices, métodos y juegos. |
-| [Repositorio_Programaci-n](https://github.com/Ivanjrg9/Repositorio_Programaci-n) | Programación orientada a objetos en Java: clases, herencia, interfaces y colecciones. |
-| [EntornosEvaluacionFinal](https://github.com/Ivanjrg9/EntornosEvaluacionFinal) | Entornos de desarrollo: proyecto Java con Maven y pruebas unitarias con JUnit. |
+| [JarvisV2](https://github.com/Ivanjrg9/JarvisV2) | App de escritorio para Windows que organiza varias sesiones de Claude Code en espacios de trabajo. Electron y xterm.js. |
+| [Portfolio](https://github.com/Ivanjrg9/portfolio-ivan) | Mi portfolio, en HTML, CSS y JavaScript sin librerías. Publicado en [ivanramos.dev](https://ivanramos.dev). |
+| [Spring Boot con Docker](https://github.com/Ivanjrg9/dwes-springboot-docker) | Aplicación Spring Boot en Docker, con NGINX como proxy inverso y Docker Compose. |
+
+## Webs para clientes
+
+| Web | Descripción |
+|---|---|
+| [Carol T’](https://carolt.es) | Web de una tienda de ropa, bolsos y bisutería en Alicante. React, Vite y Tailwind. |
+| [Aperitivos Gisbert](https://aperitivosgisbert.com) | Web de una vinoteca. HTML, CSS y JavaScript. |
+
+## Prácticas de clase
+
+| Repositorio | Contenido |
+|---|---|
+| [Programación orientada a objetos](https://github.com/Ivanjrg9/programacion-orientada-objetos-java) | Java: clases, herencia, interfaces y colecciones. |
+| [Ejercicios de programación](https://github.com/Ivanjrg9/EJERCICIOS-DAW-2026) | Java (1º DAW): bucles, vectores, matrices, métodos y juegos. |
+| [Entornos de desarrollo](https://github.com/Ivanjrg9/EntornosEvaluacionFinal) | Proyecto Java con Maven y pruebas unitarias con JUnit. |
+| [Despliegue con NGINX](https://github.com/Ivanjrg9/dwes-despliegue-nginx) | Sitio estático servido con NGINX en Docker. |
 
 ## Contacto
 
