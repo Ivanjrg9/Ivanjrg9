@@ -1,10 +1,12 @@
-<h1 align="center">Hola, soy Ivan 👋</h1>
+<h1 align="center">Hola, soy Ivan</h1>
 
 <p align="center">Estudiante de 2º de Desarrollo de Aplicaciones Web (DAW) · Alicante</p>
 
 <p align="center">
+  <a href="https://ivanramos.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-ivanramos.dev-222222?style=flat"></a>
+  <a href="https://ramostudio.es"><img alt="RamoStudio" src="https://img.shields.io/badge/RamoStudio-ramostudio.es-002B42?style=flat"></a>
   <a href="https://www.linkedin.com/in/ivan-ramos-gamarra-438559402"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Ivan%20Ramos%20Gamarra-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:ramosgamarraivanjose@yahoo.es"><img alt="Correo" src="https://img.shields.io/badge/Correo-ramosgamarraivanjose%40yahoo.es-6001D2?style=flat&logo=yahoo&logoColor=white"></a>
+  <a href="mailto:contactoivan00@gmail.com"><img alt="Correo" src="https://img.shields.io/badge/Correo-contactoivan00%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white"></a>
 </p>
 
 ## Sobre mí
@@ -45,5 +47,7 @@ Me estoy formando en desarrollo web y construyo aplicaciones de principio a fin:
 
 ## Contacto
 
+- Portfolio: [ivanramos.dev](https://ivanramos.dev)
+- RamoStudio, mi estudio web: [ramostudio.es](https://ramostudio.es)
 - LinkedIn: [Ivan Ramos Gamarra](https://www.linkedin.com/in/ivan-ramos-gamarra-438559402)
-- Correo: [ramosgamarraivanjose@yahoo.es](mailto:ramosgamarraivanjose@yahoo.es)
+- Correo: [contactoivan00@gmail.com](mailto:contactoivan00@gmail.com)
